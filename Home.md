@@ -16,11 +16,13 @@ Often, genome assembly projects have illumina whole genome sequencing reads avai
     * Phase block statistics and switch error rates
     * Phased block tracks for each haplotype in the assembly
 
-## Prepare meryl dbs
+## 1. Prepare meryl dbs
 1. Get the right k size
 2. Build k-mer dbs with meryl
 3. Build hap-mers for trios
 
-## Analysis
+For more details, see [this page](https://github.com/marbl/merqury/wiki/1.-Prepare-meryl-dbs).
+
+## 2. Analysis
 1. Overall assembly evaluation
 2. Phasing assessment with hap-mers
