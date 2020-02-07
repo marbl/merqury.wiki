@@ -11,13 +11,13 @@ Often, genome assembly projects have illumina whole genome sequencing reads avai
 For more details, see [this page](https://github.com/marbl/merqury/wiki/1.-Prepare-meryl-dbs).
 
 ## 2. Overall assembly evaluation
-    * Reference free QV estimate
-    * k-mer completeness (recovery rate)
-    * Spectra copy number spectrum
-    * Tracks for erroneous k-mers (bases) in the assembly
+1. Reference free QV estimate
+2. k-mer completeness (recovery rate)
+3. Spectra copy number analysis
+4. Track error bases in the assembly
 
 ## 3. Phasing assessment with hap-mers
-    * Hap-mer completeness (recovery rate) and blob plots
-    * Spectra copy number analysis per hap-mers
-    * Phase block statistics and switch error rates
-    * Phased block tracks for each haplotype in the assembly
+1. Hap-mer completeness (recovery rate) and blob plots
+2. Spectra copy number analysis per hap-mers
+3. Phase block statistics and switch error rates
+4. Track each haplotype block in the assembly
